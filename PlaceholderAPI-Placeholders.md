@@ -4,4 +4,4 @@
 * `%advancedkits_locked_kits%` - Displays the count of all player locked (no permission) kits.
 * `%advancedkits_kit_status_<kit>%` - Displays the type (AVAILABLE, UNAVAILABLE, LOCKED) of a kit status.
 * `%advancedkits_kit_levels_<kit>%` - Displays the count of all kit levels.
-* `%advancedkits_kit_redeemed_times_<kit>%` - Displays the redeemed times statistic of a kit.
+* `%advancedkits_kit_redeemed_times_<kit>%` - Displays the count of redeemed times of a kit.
